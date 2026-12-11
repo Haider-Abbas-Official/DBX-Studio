@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="320" viewBox="0 0 1180 320" role="img" aria-label="DBX Studio, Database tools and algorithm benchmarks">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#324150" stroke-opacity=".38"/></pattern>
+    <linearGradient id="base"><stop stop-color="#111922"/><stop offset="1" stop-color="#090e16"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#65e5cb" stop-opacity=".19"/><stop offset="1" stop-color="#65e5cb" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect x="10" y="10" width="1160" height="300" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="10" y="10" width="1160" height="300" fill="url(#base)"/>
+    <rect x="770" y="10" width="400" height="300" fill="url(#grid)"/>
+    <ellipse cx="970" cy="160" rx="196" ry="150" fill="url(#glow)"/>
+    <circle cx="970" cy="160" r="110" fill="none" stroke="#65e5cb" stroke-opacity=".24" stroke-dasharray="3 9"/>
+    <circle cx="970" cy="160" r="88" fill="none" stroke="#65e5cb" stroke-opacity=".19"/>
+    <path d="M803 160h44m245 0h44M970 26v23m0 222v23" stroke="#65e5cb" stroke-opacity=".58"/>
+    <g fill="none" stroke="#65e5cb" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="966" cy="118" rx="54" ry="19"/>
+      <path d="M912 118v67c0 11 24 19 54 19 8 0 15-1 22-2m32-84v44M912 141c0 11 24 19 54 19s54-8 54-19m-108 22c0 11 24 19 54 19 8 0 15-1 22-2"/>
+      <circle cx="1016" cy="190" r="23" fill="#142b32"/><path d="m1006 190 7 7 13-14"/>
+    </g>
+    <path d="M58 66h36" stroke="#65e5cb" stroke-width="3"/>
+    <text x="108" y="72" fill="#65e5cb" font-family="Consolas,monospace" font-size="18" letter-spacing="2.3">03 / DATABASE TOOLS</text>
+    <text x="54" y="179" fill="#f0f3f7" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="81">DBX Studio</text>
+    <text x="60" y="230" fill="#acbac8" font-family="Consolas,monospace" font-size="20">Database import  /  Search, sort and benchmark</text>
+    <path d="M59 267h660" stroke="#394958" stroke-width="1"/>
+    <circle cx="60" cy="267" r="3" fill="#65e5cb"/>
+  </g>
+  <rect x="10.5" y="10.5" width="1159" height="299" rx="24" fill="none" stroke="#3b4959"/>
+</svg>

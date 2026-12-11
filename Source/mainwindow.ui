@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+  <class>MainWindow</class>
+  <widget class="QMainWindow" name="MainWindow">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>1360</width>
+        <height>760</height>
+      </rect>
+    </property>
+    <property name="windowTitle">
+      <string>DBX Studio</string>
+    </property>
+    <property name="styleSheet">
+      <string>QWidget {font-family:"Segoe UI"; font-size:14px; color:#172943;} #centralwidget {background:#f7f8fd;} QFrame#sidebar,QFrame#topbar,QFrame#hero,QFrame#recentCard {background:white;border:1px solid #e1e5ef;} #hero,#recentCard {border-radius:14px;} QPushButton {background:transparent;border:0;text-align:left;padding:8px 12px;border-radius:7px;} QPushButton:hover {background:#eef2ff;} #dashboard,#create {background:#355fff;color:white;} #create:hover {background:#284cdd;} #open,#emblem,#footer {background:#edf2ff;border-radius:8px;} #brand,#sectionTitle,#barTitle {font-weight:600;} #brand,#sectionTitle {font-size:17px;} #title {font-size:27px;font-weight:600;} #subtitle,#empty,#status {color:#58657a;} #emblem {color:#355fff;font-size:20px;font-weight:bold;padding:9px;} #footer {padding:10px;color:#506079;font-size:12px;} QWidget {font-size:12px;} #brand,#sectionTitle {font-size:14px;} #title {font-size:22px;} QPushButton {padding:5px 8px;} #create,#open {padding:8px 14px;} #emblem {padding:12px;} #hero {min-height:225px;} #recentCard {min-height:114px;} #sidebar QPushButton {padding:8px 10px;} #brand {padding-left:10px;}</string>
+    </property>
+    <property name="windowIcon">
+      <iconset resource="dashboard.qrc">
+        <normaloff>:/icons/logo.svg</normaloff>:/icons/logo.svg</iconset>
+    </property>
+    <widget class="QWidget" name="centralwidget">
+      <layout class="QHBoxLayout" name="shell">
+        <property name="leftMargin">
+          <number>0</number>
+        </property>
+        <property name="topMargin">
+          <number>0</number>
+        </property>
+        <property name="rightMargin">
+          <number>0</number>
+        </property>
+        <property name="bottomMargin">
+          <number>0</number>
+        </property>
+        <property name="spacing">
+          <number>0</number>
+        </property>
+        <item>
+          <widget class="QFrame" name="sidebar">
+            <property name="minimumSize">
+              <size>
+                <width>195</width>
+                <height>0</height>
+              </size>
+            </property>
+            <property name="maximumSize">
+              <size>
+                <width>195</width>
+                <height>16777215</height>
+              </size>
+            </property>
+            <layout class="QVBoxLayout" name="navigation">
+              <property name="leftMargin">
+                <number>10</number>
+              </property>
+              <property name="topMargin">
+                <number>16</number>
+              </property>
+              <property name="rightMargin">
+                <number>10</number>
+              </property>
+              <property name="bottomMargin">
+                <number>12</number>
+              </property>
+              <property name="spacing">
+                <number>5</number>
+              </property>
+              <item>
+                <widget class="QLabel" name="brand">
+                  <property name="text">
+                    <string>&lt;img src=":/icons/logo.svg" width="22" height="22"/&gt; &amp;nbsp; DBX Studio</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <spacer name="brandSpacing">
+                  <property name="orientation">
+                    <enum>Qt::Vertical</enum>
+                  </property>
+                  <property name="sizeType">
+                    <enum>QSizePolicy::Fixed</enum>
+                  </property>
+                  <property name="sizeHint">
+                    <size>
+                      <width>0</width>
+                      <height>18</height>
+                    </size>
+                  </property>
+                </spacer>
+              </item>
+              <item>
+                <widget class="QPushButton" name="dashboard">
+                  <property name="text">
+                    <string>Dashboard</string>
+                  </property>
+                  <property name="icon">
+                    <iconset resource="dashboard.qrc">
+                      <normaloff>:/icons/dashboard.svg</normaloff>:/icons/dashboard.svg</iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>15</width>
+                      <height>15</height>
+                    </size>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="explorer">
+                  <property name="text">
+                    <string>Data Explorer</string>
+                  </property>
+                  <property name="icon">
+                    <iconset resource="dashboard.qrc">
+                      <normaloff>:/icons/explorer.svg</normaloff>:/icons/explorer.svg</iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>15</width>
+                      <height>15</height>
+                    </size>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="search">
+                  <property name="text">
+                    <string>Search Lab</string>
+                  </property>
+                  <property name="icon">
+                    <iconset resource="dashboard.qrc">
+                      <normaloff>:/icons/search.svg</normaloff>:/icons/search.svg</iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>15</width>
+                      <height>15</height>
+                    </size>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="sorting">
+                  <property name="text">
+                    <string>Sorting Lab</string>
+                  </property>
+                  <property name="icon">
+                    <iconset resource="dashboard.qrc">
+                      <normaloff>:/icons/sorting.svg</normaloff>:/icons/sorting.svg</iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>15</width>
+                      <height>15</height>
+                    </size>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QPushButton" name="performance">
+                  <property name="text">
+                    <string>Performance Lab</string>
+                  </property>
+                  <property name="icon">
+                    <iconset resource="dashboard.qrc">
+                      <normaloff>:/icons/performance.svg</normaloff>:/icons/performance.svg</iconset>
+                  </property>
+                  <property name="iconSize">
+                    <size>
+                      <width>15</width>
+                      <height>15</height>
+                    </size>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <spacer name="navSpace">
+                  <property name="orientation">
+                    <enum>Qt::Vertical</enum>
+                  </property>
+                  <property name="sizeHint">
+                    <size>
+                      <width>1</width>
+                      <height>1</height>
+                    </size>
+                  </property>
+                </spacer>
+              </item>
+            </layout>
+          </widget>
+        </item>
+        <item>
+          <layout class="QVBoxLayout" name="workspace">
+            <property name="leftMargin">
+              <number>0</number>
+            </property>
+            <property name="topMargin">
+              <number>0</number>
+            </property>
+            <property name="rightMargin">
+              <number>0</number>
+            </property>
+            <property name="bottomMargin">
+              <number>0</number>
+            </property>
+            <property name="spacing">
+              <number>0</number>
+            </property>
+            <item>
+              <widget class="QFrame" name="topbar">
+                <layout class="QHBoxLayout" name="header">
+                  <property name="leftMargin">
+                    <number>20</number>
+                  </property>
+                  <property name="topMargin">
+                    <number>12</number>
+                  </property>
+                  <property name="rightMargin">
+                    <number>20</number>
+                  </property>
+                  <property name="bottomMargin">
+                    <number>12</number>
+                  </property>
+                  <property name="spacing">
+                    <number>12</number>
+                  </property>
+                  <item>
+                    <widget class="QLabel" name="barTitle">
+                      <property name="text">
+                        <string>Dashboard</string>
+                      </property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QLabel" name="status">
+                      <property name="text">
+                        <string>No database open</string>
+                      </property>
+                      <property name="alignment">
+                        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </widget>
+            </item>
+            <item>
+              <layout class="QVBoxLayout" name="content">
+                <property name="leftMargin">
+                  <number>55</number>
+                </property>
+                <property name="topMargin">
+                  <number>25</number>
+                </property>
+                <property name="rightMargin">
+                  <number>55</number>
+                </property>
+                <property name="bottomMargin">
+                  <number>20</number>
+                </property>
+                <property name="spacing">
+                  <number>16</number>
+                </property>
+                <item>
+                  <widget class="QFrame" name="hero">
+                    <layout class="QVBoxLayout" name="welcomeLayout">
+                      <property name="leftMargin">
+                        <number>18</number>
+                      </property>
+                      <property name="topMargin">
+                        <number>24</number>
+                      </property>
+                      <property name="rightMargin">
+                        <number>18</number>
+                      </property>
+                      <property name="bottomMargin">
+                        <number>24</number>
+                      </property>
+                      <property name="spacing">
+                        <number>12</number>
+                      </property>
+                      <item alignment="Qt::AlignHCenter">
+                        <widget class="QLabel" name="emblem">
+                          <property name="text">
+                            <string>&lt;img src=":/icons/logo.svg" width="26" height="26"/&gt;</string>
+                          </property>
+                          <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                          </property>
+                        </widget>
+                      </item>
+                      <item>
+                        <widget class="QLabel" name="title">
+                          <property name="text">
+                            <string>Welcome to DBX Studio</string>
+                          </property>
+                          <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                          </property>
+                        </widget>
+                      </item>
+                      <item>
+                        <widget class="QLabel" name="subtitle">
+                          <property name="text">
+                            <string>Create a local .dbx database or open an existing file to explore your data.</string>
+                          </property>
+                          <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                          </property>
+                        </widget>
+                      </item>
+                      <item>
+                        <layout class="QHBoxLayout" name="actions" stretch="1,0,0,1">
+                          <property name="leftMargin">
+                            <number>0</number>
+                          </property>
+                          <property name="topMargin">
+                            <number>6</number>
+                          </property>
+                          <property name="rightMargin">
+                            <number>0</number>
+                          </property>
+                          <property name="bottomMargin">
+                            <number>0</number>
+                          </property>
+                          <property name="spacing">
+                            <number>10</number>
+                          </property>
+                          <item>
+                            <widget class="QWidget" name="leftGap">
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="create">
+                              <property name="text">
+                                <string>Create New Database</string>
+                              </property>
+                              <property name="icon">
+                                <iconset resource="dashboard.qrc">
+                                  <normaloff>:/icons/create.svg</normaloff>:/icons/create.svg</iconset>
+                              </property>
+                              <property name="iconSize">
+                                <size>
+                                  <width>15</width>
+                                  <height>15</height>
+                                </size>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QPushButton" name="open">
+                              <property name="text">
+                                <string>Open Existing Database</string>
+                              </property>
+                              <property name="icon">
+                                <iconset resource="dashboard.qrc">
+                                  <normaloff>:/icons/open.svg</normaloff>:/icons/open.svg</iconset>
+                              </property>
+                              <property name="iconSize">
+                                <size>
+                                  <width>15</width>
+                                  <height>15</height>
+                                </size>
+                              </property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QWidget" name="rightGap">
+                            </widget>
+                          </item>
+                        </layout>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QLabel" name="sectionTitle">
+                    <property name="text">
+                      <string>Recently Opened Databases</string>
+                    </property>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QFrame" name="recentCard">
+                    <layout class="QVBoxLayout" name="recentLayout">
+                      <property name="leftMargin">
+                        <number>18</number>
+                      </property>
+                      <property name="topMargin">
+                        <number>23</number>
+                      </property>
+                      <property name="rightMargin">
+                        <number>18</number>
+                      </property>
+                      <property name="bottomMargin">
+                        <number>23</number>
+                      </property>
+                      <property name="spacing">
+                        <number>0</number>
+                      </property>
+                      <item>
+                        <widget class="QLabel" name="empty">
+                          <property name="text">
+                            <string>Databases you open will appear here.</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QLabel" name="footer">
+                    <property name="text">
+                      <string>Ready — Select a database to begin</string>
+                    </property>
+                  </widget>
+                </item>
+                <item>
+                  <spacer name="pageSpace">
+                    <property name="orientation">
+                      <enum>Qt::Vertical</enum>
+                    </property>
+                    <property name="sizeHint">
+                      <size>
+                        <width>1</width>
+                        <height>1</height>
+                      </size>
+                    </property>
+                  </spacer>
+                </item>
+              </layout>
+            </item>
+          </layout>
+        </item>
+      </layout>
+    </widget>
+  </widget>
+  <resources>
+    <include location="dashboard.qrc" />
+  </resources>
+  <connections />
+</ui>

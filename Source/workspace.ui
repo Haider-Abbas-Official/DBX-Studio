@@ -1,0 +1,1602 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>Workspace</class>
+<widget class="QWidget" name="Workspace">
+<layout class="QVBoxLayout" name="layout92">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QStackedWidget" name="pages">
+<widget class="QWidget" name="overview">
+<layout class="QVBoxLayout" name="layout20">
+<property name="leftMargin">
+<number>18</number>
+</property>
+<property name="topMargin">
+<number>18</number>
+</property>
+<property name="rightMargin">
+<number>18</number>
+</property>
+<property name="bottomMargin">
+<number>18</number>
+</property>
+<property name="spacing">
+<number>12</number>
+</property>
+<item>
+<layout class="QHBoxLayout" name="layout10">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QFrame" name="card2">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout3">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label1">
+<property name="text">
+<string>TOTAL TABLES</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="tableCount">
+<property name="role" stdset="0">
+<string>metric</string>
+</property>
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card5">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout6">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label4">
+<property name="text">
+<string>TOTAL RECORDS</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="recordCount">
+<property name="role" stdset="0">
+<string>metric</string>
+</property>
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card8">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout9">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label7">
+<property name="text">
+<string>DATABASE</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="dbName">
+<property name="role" stdset="0">
+<string>metric</string>
+</property>
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QFrame" name="card13">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout14">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<layout class="QHBoxLayout" name="layout12">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label11">
+<property name="text">
+<string>Quick actions</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="newTable">
+<property name="text">
+<string>Create Table</string>
+</property>
+<property name="role" stdset="0">
+<string>primary</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="newRecord">
+<property name="text">
+<string>Add Record</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="goSearch">
+<property name="text">
+<string>Search</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="goBench">
+<property name="text">
+<string>Benchmark</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card17">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout18">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<layout class="QHBoxLayout" name="layout16">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label15">
+<property name="text">
+<string>Available Tables</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLineEdit" name="filterTables">
+<property name="placeholderText">
+<string>Filter tables…</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QTableWidget" name="catalog">
+<property name="alternatingRowColors">
+<bool>true</bool>
+</property>
+<property name="showGrid">
+<bool>false</bool>
+</property>
+<property name="editTriggers">
+<set>QAbstractItemView::NoEditTriggers</set>
+</property>
+<property name="selectionBehavior">
+<enum>QAbstractItemView::SelectRows</enum>
+</property>
+<property name="selectionMode">
+<enum>QAbstractItemView::SingleSelection</enum>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<spacer name="space19">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeHint">
+<size>
+<width>1</width>
+<height>1</height>
+</size>
+</property>
+</spacer>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="dataPage">
+<layout class="QVBoxLayout" name="layout28">
+<property name="leftMargin">
+<number>18</number>
+</property>
+<property name="topMargin">
+<number>18</number>
+</property>
+<property name="rightMargin">
+<number>18</number>
+</property>
+<property name="bottomMargin">
+<number>18</number>
+</property>
+<property name="spacing">
+<number>12</number>
+</property>
+<item>
+<layout class="QHBoxLayout" name="layout27">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QFrame" name="card22">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout23">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label21">
+<property name="text">
+<string>Tables</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QListWidget" name="tables">
+<property name="maximumSize">
+<size>
+<width>155</width>
+<height>16777215</height>
+</size>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="addTable">
+<property name="text">
+<string>Create Table</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card25">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout26">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="tableName">
+<property name="text">
+<string>Students</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout24">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QPushButton" name="add">
+<property name="text">
+<string>Add Record</string>
+</property>
+<property name="role" stdset="0">
+<string>primary</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="edit">
+<property name="text">
+<string>Edit</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="remove">
+<property name="text">
+<string>Delete</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QLineEdit" name="filter">
+<property name="placeholderText">
+<string>Filter records…</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QTableWidget" name="records">
+<property name="alternatingRowColors">
+<bool>true</bool>
+</property>
+<property name="showGrid">
+<bool>false</bool>
+</property>
+<property name="editTriggers">
+<set>QAbstractItemView::NoEditTriggers</set>
+</property>
+<property name="selectionBehavior">
+<enum>QAbstractItemView::SelectRows</enum>
+</property>
+<property name="selectionMode">
+<enum>QAbstractItemView::SingleSelection</enum>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="findPage">
+<layout class="QVBoxLayout" name="layout46">
+<property name="leftMargin">
+<number>18</number>
+</property>
+<property name="topMargin">
+<number>18</number>
+</property>
+<property name="rightMargin">
+<number>18</number>
+</property>
+<property name="bottomMargin">
+<number>18</number>
+</property>
+<property name="spacing">
+<number>12</number>
+</property>
+<item>
+<widget class="QFrame" name="card39">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout40">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label29">
+<property name="text">
+<string>Search Configuration</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout38">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<layout class="QVBoxLayout" name="layout31">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label30">
+<property name="text">
+<string>Table</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="findTable">
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QVBoxLayout" name="layout33">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label32">
+<property name="text">
+<string>Column</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="findColumn">
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QVBoxLayout" name="layout35">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label34">
+<property name="text">
+<string>Algorithm</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="findAlgorithm">
+<item>
+<property name="text">
+<string>Binary Search</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Linear Search</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Jump Search</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Interpolation Search</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Hash Table</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>BST</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>AVL</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Trie Prefix</string>
+</property>
+</item>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QVBoxLayout" name="layout37">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label36">
+<property name="text">
+<string>Value</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLineEdit" name="query">
+<property name="placeholderText">
+<string>Search value</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QPushButton" name="findRun">
+<property name="text">
+<string>Preview Search</string>
+</property>
+<property name="role" stdset="0">
+<string>primary</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card41">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout42">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="findStatus">
+<property name="text">
+<string>Enter a value to preview matches.</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card44">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout45">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label43">
+<property name="text">
+<string>Matching Results</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QTableWidget" name="findResults">
+<property name="alternatingRowColors">
+<bool>true</bool>
+</property>
+<property name="showGrid">
+<bool>false</bool>
+</property>
+<property name="editTriggers">
+<set>QAbstractItemView::NoEditTriggers</set>
+</property>
+<property name="selectionBehavior">
+<enum>QAbstractItemView::SelectRows</enum>
+</property>
+<property name="selectionMode">
+<enum>QAbstractItemView::SingleSelection</enum>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="sortPage">
+<layout class="QVBoxLayout" name="layout73">
+<property name="leftMargin">
+<number>18</number>
+</property>
+<property name="topMargin">
+<number>18</number>
+</property>
+<property name="rightMargin">
+<number>18</number>
+</property>
+<property name="bottomMargin">
+<number>18</number>
+</property>
+<property name="spacing">
+<number>12</number>
+</property>
+<item>
+<widget class="QFrame" name="card57">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout58">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label47">
+<property name="text">
+<string>Sort Configuration</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout56">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<layout class="QVBoxLayout" name="layout49">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label48">
+<property name="text">
+<string>Table</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="sortTable">
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QVBoxLayout" name="layout51">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label50">
+<property name="text">
+<string>Column</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="sortColumn">
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QVBoxLayout" name="layout53">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label52">
+<property name="text">
+<string>Algorithm</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="sortAlgorithm">
+<item>
+<property name="text">
+<string>Quick Sort</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Merge Sort</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Heap Sort</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Insertion Sort</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Selection Sort</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Bubble Sort</string>
+</property>
+</item>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QVBoxLayout" name="layout55">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label54">
+<property name="text">
+<string>Order</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="order">
+<item>
+<property name="text">
+<string>Ascending</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Descending</string>
+</property>
+</item>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QPushButton" name="sortRun">
+<property name="text">
+<string>Preview Sort</string>
+</property>
+<property name="role" stdset="0">
+<string>primary</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout65">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QFrame" name="card60">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout61">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label59">
+<property name="text">
+<string>ROWS</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="sortCount">
+<property name="role" stdset="0">
+<string>metric</string>
+</property>
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card63">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout64">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label62">
+<property name="text">
+<string>ORDER</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="sortOrder">
+<property name="role" stdset="0">
+<string>metric</string>
+</property>
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout72">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QFrame" name="card67">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout68">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label66">
+<property name="text">
+<string>Sorted Records</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QTableWidget" name="sortResults">
+<property name="alternatingRowColors">
+<bool>true</bool>
+</property>
+<property name="showGrid">
+<bool>false</bool>
+</property>
+<property name="editTriggers">
+<set>QAbstractItemView::NoEditTriggers</set>
+</property>
+<property name="selectionBehavior">
+<enum>QAbstractItemView::SelectRows</enum>
+</property>
+<property name="selectionMode">
+<enum>QAbstractItemView::SingleSelection</enum>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card70">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout71">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label69">
+<property name="text">
+<string>Before / After</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QTableWidget" name="comparison">
+<property name="alternatingRowColors">
+<bool>true</bool>
+</property>
+<property name="showGrid">
+<bool>false</bool>
+</property>
+<property name="editTriggers">
+<set>QAbstractItemView::NoEditTriggers</set>
+</property>
+<property name="selectionBehavior">
+<enum>QAbstractItemView::SelectRows</enum>
+</property>
+<property name="selectionMode">
+<enum>QAbstractItemView::SingleSelection</enum>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="benchPage">
+<layout class="QVBoxLayout" name="layout91">
+<property name="leftMargin">
+<number>18</number>
+</property>
+<property name="topMargin">
+<number>18</number>
+</property>
+<property name="rightMargin">
+<number>18</number>
+</property>
+<property name="bottomMargin">
+<number>18</number>
+</property>
+<property name="spacing">
+<number>12</number>
+</property>
+<item>
+<widget class="QFrame" name="card85">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout86">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label79">
+<property name="text">
+<string>Benchmark configuration</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout84">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<layout class="QVBoxLayout" name="layout81">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label80">
+<property name="text">
+<string>Operation</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="benchType">
+<item>
+<property name="text">
+<string>Searching</string>
+</property>
+</item>
+<item>
+<property name="text">
+<string>Sorting</string>
+</property>
+</item>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QVBoxLayout" name="layout83">
+<property name="leftMargin">
+<number>0</number>
+</property>
+<property name="topMargin">
+<number>0</number>
+</property>
+<property name="rightMargin">
+<number>0</number>
+</property>
+<property name="bottomMargin">
+<number>0</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label82">
+<property name="text">
+<string>Table</string>
+</property>
+<property name="role" stdset="0">
+<string>caption</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="benchTable">
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card89">
+<property name="card" stdset="0">
+<bool>true</bool>
+</property>
+<layout class="QVBoxLayout" name="layout90">
+<property name="leftMargin">
+<number>14</number>
+</property>
+<property name="topMargin">
+<number>14</number>
+</property>
+<property name="rightMargin">
+<number>14</number>
+</property>
+<property name="bottomMargin">
+<number>14</number>
+</property>
+<property name="spacing">
+<number>9</number>
+</property>
+<item>
+<widget class="QLabel" name="label87">
+<property name="text">
+<string>Benchmark comparison</string>
+</property>
+<property name="role" stdset="0">
+<string>heading</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label88">
+<property name="text">
+<string>Score compares Run ms within this benchmark: fastest = 100, slowest = 0. If all times tie, each scores 100.</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QTableWidget" name="benchmarks">
+<property name="alternatingRowColors">
+<bool>true</bool>
+</property>
+<property name="showGrid">
+<bool>false</bool>
+</property>
+<property name="editTriggers">
+<set>QAbstractItemView::NoEditTriggers</set>
+</property>
+<property name="selectionBehavior">
+<enum>QAbstractItemView::SelectRows</enum>
+</property>
+<property name="selectionMode">
+<enum>QAbstractItemView::SingleSelection</enum>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</widget>
+</widget>
+</item>
+</layout>
+</widget>
+<resources/>
+<connections/>
+</ui>

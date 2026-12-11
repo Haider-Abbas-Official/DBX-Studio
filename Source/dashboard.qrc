@@ -1,0 +1,15 @@
+<RCC>
+  <qresource prefix="/">
+    <file>icons/logo.svg</file>
+    <file>icons/dashboard.svg</file>
+    <file>icons/explorer.svg</file>
+    <file>icons/table-selected.svg</file>
+    <file>icons/search.svg</file>
+    <file>icons/sorting.svg</file>
+    <file>icons/performance.svg</file>
+    <file>icons/create.svg</file>
+    <file>icons/open.svg</file>
+    <file>icons/chevron-down.svg</file>
+    <file alias="sample.dbx">backend/DBX_Studio_Console/SampleDatabase.dbx</file>
+  </qresource>
+</RCC>

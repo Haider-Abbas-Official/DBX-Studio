@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="162" viewBox="0 0 1200 162" role="img" aria-labelledby="title">
+<title id="title">Choose SQLite, JSON or CSV, save a DBX file, then work with its data</title>
+<rect width="1200" height="162" rx="20" fill="#15284c"/>
+<g fill="#223d70" stroke="#49699f" stroke-width="1.5">
+<rect x="26" y="28" width="340" height="106" rx="13"/><rect x="430" y="28" width="340" height="106" rx="13"/><rect x="834" y="28" width="340" height="106" rx="13"/>
+</g>
+<path d="M383 81h31m-8-8 8 8-8 8m381-8h31m-8-8 8 8-8 8" fill="none" stroke="#69e3c6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<g fill="#f7faff" font-size="25" font-weight="700"><text x="196" y="75">Choose a source file</text><text x="600" y="75">Save as .dbx</text><text x="1004" y="75">Work with your data</text></g>
+<g fill="#d1e2ff" font-size="19"><text x="196" y="106">SQLite, JSON or CSV</text><text x="600" y="106">Pick a destination</text><text x="1004" y="106">Browse, search, sort and benchmark</text></g>
+</g>
+</svg>
